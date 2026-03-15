@@ -2,6 +2,8 @@
 
 A shareable OpenClaw skill for turning long-running work into a durable, file-based project workspace.
 
+Instead of relying on transient chat context, this skill turns ongoing work into durable project state on disk.
+
 ## What it solves
 
 Chat history is fragile for multi-day work.
@@ -49,10 +51,19 @@ Use this skill when the user wants to:
 - keep decisions and next steps outside chat history
 - leave a clean handoff for future sessions
 
+## Example prompts
+
+- "Start a long-term project for rebuilding my quant trading system."
+- "Create a durable project workspace for this research task."
+- "Continue my previous long-running project and tell me the next step."
+- "Set up a persistent handoff structure so we can resume this later."
+
 ## Workflow
 
 ### 1. Start
-Create `projects/<project-name>/` and copy the template from `assets/project-template/`.
+Create `projects/<project-name>/` and choose a template:
+- `assets/project-template/` for Chinese
+- `assets/project-template-en/` for English
 
 At minimum, fill:
 - `README.md`
@@ -92,7 +103,8 @@ If those are always written down, long projects survive resets.
 
 ## Included assets
 
-The `assets/project-template/` directory contains the reusable project-file templates used by the skill.
+- `assets/project-template/` — Chinese project-file templates
+- `assets/project-template-en/` — English project-file templates
 
 ## Repository contents
 
@@ -101,7 +113,15 @@ long-project-manager/
 ├── SKILL.md
 ├── README.md
 └── assets/
-    └── project-template/
+    ├── project-template/
+    │   ├── README.md
+    │   ├── STATUS.md
+    │   ├── TODO.md
+    │   ├── DECISIONS.md
+    │   ├── LOG.md
+    │   ├── REFERENCES.md
+    │   └── HANDOFF.md
+    └── project-template-en/
         ├── README.md
         ├── STATUS.md
         ├── TODO.md

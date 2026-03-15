@@ -1,13 +1,13 @@
 ---
 name: long-project-manager
-description: Create and maintain a persistent file-based workspace for long-running, multi-day, or interruption-sensitive projects so progress survives resets, fresh sessions, and model context loss. Use when the user asks to start a long-term project, continue a previous complex task, preserve working state across days, capture handoff notes, avoid losing decisions in chat history, or keep a durable project memory for research, engineering, writing, planning, or operations work.
+description: Create and maintain a persistent file-based workspace for long-running, multi-session, or interruption-sensitive work. Use when the user wants to start a long-term project, continue a previous project, preserve context across days or resets, keep durable handoff notes, or avoid losing decisions and next steps in chat history. Good for engineering, research, writing, planning, and operations work.
 ---
 
 # Long Project Manager
 
 Store long-project state in files, not only in chat.
 
-Use the bundled template in `assets/project-template/` to create a durable project folder under `projects/<project-name>/`.
+Use the bundled templates in `assets/project-template/` (Chinese) or `assets/project-template-en/` (English) to create a durable project folder under `projects/<project-name>/`.
 
 ## Project folder standard
 
@@ -27,12 +27,15 @@ When the user asks to create a long-running project or preserve context across s
 
 1. Normalize a short hyphen-case project name.
 2. Create `projects/<name>/`.
-3. Copy the full template from `assets/project-template/`.
-4. Fill at least:
+3. Choose a template language:
+   - `assets/project-template/` for Chinese
+   - `assets/project-template-en/` for English
+4. Copy the full template.
+5. Fill at least:
    - `README.md`
    - `STATUS.md`
    - `TODO.md`
-5. Tell the user the project path and the resume command or resume phrasing to use later.
+6. Tell the user the project path and the resume command or resume phrasing to use later.
 
 ## Work inside the project
 
@@ -88,3 +91,10 @@ If these four things are written down, the project can survive resets, context l
 - Treat `STATUS.md` as the first-screen dashboard.
 - Treat `HANDOFF.md` as the restart capsule.
 - Treat chat as transient and project files as durable state.
+
+## Avoid these mistakes
+
+- Do not leave important project state only in chat.
+- Do not create many extra files when the standard project files are enough.
+- Do not replace durable context with vague summaries.
+- Do not stop without making the next action explicit in `STATUS.md` or `HANDOFF.md`.
